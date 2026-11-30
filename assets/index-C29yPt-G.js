@@ -58,7 +58,7 @@
         <div class="projects-container" id="projects">
             <div class="projects-content">
                 <div class="page-titles projects-title">
-                    <h1>Projects</h1>
+                    <h1>Proj</h1>
                 </div>
                 <div class="projects-type-container">
                     <div class="projects-type-item active" data-filter="All">All</div>
